@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #292524;
+  background-color: #fff7ed;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #292524;
+  background:
+    radial-gradient(circle at 8% 10%, rgba(251, 146, 60, 0.2), transparent 34%),
+    radial-gradient(circle at 92% 5%, rgba(244, 63, 94, 0.15), transparent 30%),
+    linear-gradient(165deg, #fffaf2 0%, #fff7ed 40%, #fffbf5 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  color: #431407;
+  background: rgba(251, 146, 60, 0.45);
+}
